@@ -1,5 +1,5 @@
 NIU,grades,faculty,specialization,enrollment_year,courses_completed,thesis_topic,library_fines_pln
-100101,"['4.5', '5.0', '4.0', '5.0', '3.5', '4.5', '5.0', '4.0', '3.0', '4.5', '5.0', '4.5']",Computer Science,Machine Learning,2023,"['Linear Algebra', 'Calculus', 'Data Structures']",Transformer models optimization,0.0
+100101,"['4.5',, '4.0', '5.0', '3.5', '4.5', '5.0', '4.0', '3.0', '4.5', '5.0', '4.5']",Computer Science,Machine Learning,2023,"['Linear Algebra', 'Calculus', 'Data Structures']",Transformer models optimization,0.0
 100102,"['3.0', '3.5', '4.0', '3.0', '2.0', '3.0', '4.5', '3.5', '3.0', '4.0']",Mathematics,Financial Mathematics,2022,"['Probability', 'Statistics', 'Topology']",,15.5
 100103,"['5.0', '5.0', '4.5', '5.0', '5.0', '4.5', '4.0', '5.0', '5.0', '4.5', '5.0']",Computer Science,Software Engineering,2024,"['Introduction to Programming', 'Databases']",Microservices architecture,0.0
 100104,"['4.0', '4.5', '4.0', '3.5', '4.0', '4.5', '3.0', '4.0', '4.5']",Physics,Quantum Computing,2023,"['Quantum Mechanics', 'Electromagnetism']",Qubit coherence times,2.5
